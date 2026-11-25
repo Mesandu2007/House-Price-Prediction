@@ -1,0 +1,25 @@
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.ipynb_checkpoints/
+
+# IDE
+**/.idea/
+.vscode/
+
+# Next.js
+Frontend/node_modules/
+Frontend/.next/
+Frontend/out/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Exclude duplicate models
+House Price Prediction Backend/models/random_forest.pkl
+House Price Prediction Backend/models/tuned/random_forest.pkl
